@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Dynamic floating rising bubbles animation */
+  @keyframes floatUp {
+    0% {
+      transform: translateY(100%) scale(0.7);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.15;
+    }
+    90% {
+      opacity: 0.15;
+    }
+    100% {
+      transform: translateY(-800%) scale(1.3);
+      opacity: 0;
+    }
+  }
+
+  /* Water waving keyframes */
+  @keyframes waveMoveSlow {
+    0% { transform: translateX(0) scaleY(1); }
+    50% { transform: translateX(-25%) scaleY(1.08); }
+    100% { transform: translateX(0) scaleY(1); }
+  }
+
+  @keyframes waveMoveFast {
+    0% { transform: translateX(0) scaleY(1.02); }
+    50% { transform: translateX(20%) scaleY(0.95); }
+    100% { transform: translateX(0) scaleY(1.02); }
+  }
+
+  /* Fish swimming in loops keyframes */
+  @keyframes swim {
+    0% {
+      transform: translateX(-40px) translateY(0px) rotate(2deg);
+    }
+    50% {
+      transform: translateX(180px) translateY(-5px) rotate(-2deg);
+    }
+    100% {
+      transform: translateX(-40px) translateY(0px) rotate(2deg);
+    }
+  }
+
+  .animate-float {
+    animation: floatUp 6s ease-in infinite;
+  }
+
+  .animate-wave-slow {
+    animation: waveMoveSlow 8s ease-in-out infinite;
+    transform-origin: bottom center;
+  }
+
+  .animate-wave-fast {
+    animation: waveMoveFast 6s ease-in-out infinite;
+    transform-origin: bottom center;
+  }
+
+  .animate-swim {
+    animation: swim 14s ease-in-out infinite;
+  }
+
+  /* Gridded blueprint backdrop */
+  .bg-grid {
+    background-size: 20px 20px;
+    background-image: 
+      linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  }
+}
+
+/* Custom scrollbars for code pre containers */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}

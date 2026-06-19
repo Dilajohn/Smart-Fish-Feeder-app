@@ -1,0 +1,6 @@
+{
+  "name": "Smart Fish Feeder Design ",
+  "description": "An interactive logo , splash screen variation explorer, and multi-platform asset export creator for the Smart Fish Feeder app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
